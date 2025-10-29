@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "DigiEdit Sidepanel",
+  "version": "1.0",
+  "description": "Extract text from page and enable scroll sync with side panel.",
+  "permissions": [
+    "sidePanel",
+    "scripting",
+    "tabs",
+    "storage",
+    "contextMenus",
+    "activeTab"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "Open DigiEdit Sidepanel" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["contentScript.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    { "resources": ["sidepanel.html", "sidepanel.js", "sidepanel.css"], "matches": ["<all_urls>"] }
+  ]
+}

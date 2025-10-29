@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+#controls { display:flex; gap:6px; padding:8px; background:#f4f4f4; align-items:center; }
+#search-input { flex:1; padding:6px; }
+.mirror-section { padding:12px; border-bottom:1px solid #eee; }
+.mirror-paragraph { margin:6px 0; white-space:pre-wrap; }
+mark.highlight { background: yellow; }
+#panel-container { background: white; }
